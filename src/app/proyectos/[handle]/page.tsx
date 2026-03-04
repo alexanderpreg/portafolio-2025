@@ -7,6 +7,12 @@ import Link from 'next/link';
 interface Params {
   handle: string;
 }
+export async function generateStaticParams() {
+  // Usamos el mismo array de proyectos que ya importaste arriba
+  return projects.map((project) => ({
+    handle: project.handle,
+  }));
+}
 
 export default async function ProjectDetail({ params }: { params: Promise<Params> }) {
   const { handle } = await params;
