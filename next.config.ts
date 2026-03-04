@@ -1,6 +1,8 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  output: 'export', // Esto genera la carpeta 'out' con tu HTML
+
   images: {
     remotePatterns: [
       {
