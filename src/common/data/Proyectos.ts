@@ -44,7 +44,7 @@ const projects: Project[] = [
     tech: ['Javascript', 'Tailwind CSS', 'Vercel', 'css', 'swiper js'],
     website: 'https://cala-frontend.vercel.app/',
     dominio: 'cala-frontend.vercel.app',
-    github: 'https://github.com/luandeer/cala-frontend',
+    github: 'https://github.com/alexanderpreg/cala-frontend',
     images: [
       '/proyectos/grupo-cala/4.webp',
       '/proyectos/grupo-cala/3.webp',
@@ -60,7 +60,7 @@ const projects: Project[] = [
     tech: ['Javascript', 'Tailwind CSS', 'Vercel', 'css', 'swiper js'],
     website: 'https://fundacion-ignacia-dun.vercel.app/',
     dominio: 'fundacion-ignacia.vercel.app',
-    github: 'https://github.com/luandeer/fundacion-ignacia',
+    github: 'https://github.com/alexanderpreg/fundacion-ignacia',
     images: [
       '/proyectos/fundacion-ignacia/1.webp',
       '/proyectos/fundacion-ignacia/2.webp',

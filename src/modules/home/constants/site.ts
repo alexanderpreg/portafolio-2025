@@ -1,4 +1,4 @@
-export const GITHUB_USERNAME = 'luandeer';
+export const GITHUB_USERNAME = 'alexanderpreg';
 export const SOURCE_CODE_GITHUB_REPO = '';
 export const SOURCE_CODE_GITHUB_URL = '';
 

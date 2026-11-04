@@ -15,9 +15,9 @@ export const socialProfiles = [
   {
     id: 'github',
     name: 'GitHub',
-    handle: '@luandeer',
+    handle: '@alexanderpreg',
     icon: <GithubIcon size={20} />,
-    url: 'https://github.com/luandeer',
+    url: 'https://github.com/alexanderpreg',
   },
   {
     id: 'instagram',

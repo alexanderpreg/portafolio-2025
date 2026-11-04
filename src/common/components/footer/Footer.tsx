@@ -33,7 +33,7 @@ const Footer = () => {
         </a>
         <a
           className="text-text-2 hover:bg-surface-4 grid h-10 w-10 place-items-center rounded-md"
-          href="https://github.com/luandeer"
+          href="https://github.com/alexanderpreg"
           target="_blank"
           rel="noopener noreferrer"
         >
