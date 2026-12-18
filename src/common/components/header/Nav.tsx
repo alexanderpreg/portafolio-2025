@@ -4,7 +4,7 @@ import { ActiveLink } from './ActiveLink';
 
 export const NavLinks = () => {
   return (
-    <div className="flex w-full items-center gap-2">
+    <div className="flex w-full items-center gap-5">
       {links.map((link) => {
         return <ActiveLink key={link.name} {...link} />;
       })}

@@ -13,5 +13,6 @@ export const useCertificateModalStore = create<CertificateModalStore>((set) => (
   isOpen: false,
 
   openModal: (cert) => set({ selectedCertificate: cert, isOpen: true }),
-  closeModal: () => set({ selectedCertificate: null, isOpen: false }),
+  // Conserva el certificado para que siga visible mientras la ventana se desvanece
+  closeModal: () => set({ isOpen: false }),
 }));

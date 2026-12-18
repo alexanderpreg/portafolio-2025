@@ -1,6 +1,6 @@
 import Footer from '@/common/components/footer/Footer';
 import { Header } from '@/common/components/header/Header';
-import { TooltipProvider } from '@/common/components/shadcn-ui/tooltip';
+import { site } from '@/common/data/site';
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
@@ -16,8 +16,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Telmo ALexander',
-  description: 'Este es mi portafolio como desarrollador de software.',
+  metadataBase: new URL(site.url),
+  title: { default: `${site.name} | ${site.role}`, template: `%s | ${site.name}` },
+  description: site.description,
+  openGraph: {
+    type: 'website',
+    locale: 'es_PE',
+    siteName: site.name,
+    title: `${site.name} | ${site.role}`,
+    description: site.description,
+    images: [{ url: '/og.png', width: 1200, height: 630 }],
+  },
+  twitter: { card: 'summary_large_image' },
 };
 
 export default function RootLayout({
@@ -26,13 +36,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col bg-neutral-950 antialiased`}
-      >
+    <html lang="es" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className="flex min-h-screen flex-col bg-neutral-950 font-sans antialiased">
         <Header />
 
-        <TooltipProvider delayDuration={0}> {children}</TooltipProvider>
+        {children}
 
         <Footer />
       </body>

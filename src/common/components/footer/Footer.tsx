@@ -1,46 +1,36 @@
-import { GithubIcon } from '@/common/icons/GithubIcon';
-import { InstagramIcon } from '@/common/icons/InstagramIcon';
-import { LinkedInIcon } from '@/common/icons/LinkedInIcon';
-import { TwitterIcon } from '@/common/icons/TwitterIcon';
+import { site } from '@/common/data/site';
+import { socialProfiles } from '@/common/data/social';
+import { Container } from '../customer-ui/Container';
+import { FooterCat } from './cat/FooterCat';
 
 const Footer = () => {
   return (
-    <footer className="mx-auto flex w-full max-w-[740px] flex-col items-center justify-between py-8 text-white sm:flex-row-reverse">
-      <div className="flex flex-wrap justify-center gap-1">
-        <a
-          className="text-text-2 hover:bg-surface-4 grid h-10 w-10 place-items-center rounded-md"
-          href="https://x.com/alexanderpreg"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <TwitterIcon size={20} />
-        </a>
-        <a
-          className="text-text-2 hover:bg-surface-4 grid h-10 w-10 place-items-center rounded-md"
-          href="https://www.instagram.com/alexanderpreg/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <InstagramIcon size={20} />
-        </a>
-        <a
-          className="text-text-2 hover:bg-surface-4 grid h-10 w-10 place-items-center rounded-md"
-          href="https://www.linkedin.com/in/telmoalexander/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <LinkedInIcon size={20} />
-        </a>
-        <a
-          className="text-text-2 hover:bg-surface-4 grid h-10 w-10 place-items-center rounded-md"
-          href="https://github.com/alexanderpreg"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <GithubIcon size={20} />
-        </a>
-      </div>
-      <span className="text-sm text-gray-300">&copy;{new Date().getFullYear()} alexanderpreg</span>
+    <footer className="mt-auto overflow-hidden text-white">
+      <Container size="container">
+        <FooterCat />
+      </Container>
+      <Container
+        size="container"
+        className="flex flex-col items-end justify-between gap-2 pt-4 pb-5 sm:flex-row-reverse sm:items-center"
+      >
+        <div className="flex flex-wrap justify-center gap-1">
+          {socialProfiles.map(({ id, name, icon, url }) => (
+            <a
+              key={id}
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={name}
+              className="hover:bg-surface hover:text-brand grid size-10 place-items-center rounded-md transition-colors"
+            >
+              {icon}
+            </a>
+          ))}
+        </div>
+        <span className="text-sm text-gray-400">
+          &copy; {new Date().getFullYear()} {site.name}
+        </span>
+      </Container>
     </footer>
   );
 };
